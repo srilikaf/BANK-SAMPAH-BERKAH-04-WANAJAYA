@@ -1,0 +1,5 @@
+body{
+    background: rgb(var(--primary-900));
+    background: url('/image/bg1.jpg') center / cover, linear-gradient(Odeg, rgba(var(--primary-900), 1) 0%, rgba(var(--primary-500)) 100%);
+
+}
